@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stylish Float Layout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient( 68.1deg,  rgba(196,69,69,1) 9.2%, rgba(255,167,73,0.82) 25%, rgba(253,217,82,0.82) 43.4%, rgba(107,225,108,0.82) 58.2%, rgba(107,169,225,0.82) 75.1%, rgba(153,41,243,0.82) 87.3% );
+        }
+
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .box {
+            width: 30%;
+            float: left;
+            margin: 1.66%;
+            padding: 10px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            align-items: center;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+        }
+
+        .box h2 {
+            color: #333;
+        }
+
+        .box p {
+            color: #555;
+        }
+
+        footer {
+            clear: both;
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    🌟 My Stylish Float Layout
+</header>
+
+<div class="container">
+
+    <div class="box">
+        <h2>Box 1</h2>
+        <p>This is a floating box using CSS float property.</p>
+    </div>
+
+    <div class="box">
+        <h2>Box 2</h2>
+        <p>Boxes align side by side using float: left.</p>
+    </div>
+
+    <div class="box">
+        <h2>Box 3</h2>
+        <p>Hover to see smooth animation effects</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Stylish Web Design by Aarav Goel
+</footer>
+
+</body>
+</html>
